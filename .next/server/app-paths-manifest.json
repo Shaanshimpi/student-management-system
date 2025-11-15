@@ -1,0 +1,7 @@
+{
+  "/(payload)/admin/[[...segments]]/page": "app/(payload)/admin/[[...segments]]/page.js",
+  "/(payload)/admin/views/students/[id]/page": "app/(payload)/admin/views/students/[id]/page.js",
+  "/(payload)/admin/views/students/page": "app/(payload)/admin/views/students/page.js",
+  "/(payload)/admin/views/attendance/page": "app/(payload)/admin/views/attendance/page.js",
+  "/(payload)/admin/views/enrollments/page": "app/(payload)/admin/views/enrollments/page.js"
+}

@@ -1,0 +1,81 @@
+{
+  "pages": {
+    "/(payload)/layout": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/layout.css",
+      "static/chunks/app/(payload)/layout.js"
+    ],
+    "/(payload)/admin/[[...segments]]/not-found": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/[[...segments]]/not-found.css",
+      "static/chunks/app/(payload)/admin/[[...segments]]/not-found.js"
+    ],
+    "/(payload)/admin/[[...segments]]/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/[[...segments]]/page.css",
+      "static/chunks/app/(payload)/admin/[[...segments]]/page.js"
+    ],
+    "/(payload)/api/[...slug]/route": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/(payload)/api/[...slug]/route.js"
+    ],
+    "/(payload)/admin/views/enrollments/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/views/enrollments/page.css",
+      "static/chunks/app/(payload)/admin/views/enrollments/page.js"
+    ],
+    "/(payload)/admin/views/attendance/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/views/attendance/page.css",
+      "static/chunks/app/(payload)/admin/views/attendance/page.js"
+    ],
+    "/(payload)/admin/views/students/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/views/students/page.css",
+      "static/chunks/app/(payload)/admin/views/students/page.js"
+    ],
+    "/(payload)/admin/views/students/[id]/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/views/students/[id]/page.css",
+      "static/chunks/app/(payload)/admin/views/students/[id]/page.js"
+    ],
+    "/(payload)/admin/views/sessions/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/views/sessions/page.css",
+      "static/chunks/app/(payload)/admin/views/sessions/page.js"
+    ],
+    "/(payload)/admin/views/class-groups/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/views/class-groups/page.css",
+      "static/chunks/app/(payload)/admin/views/class-groups/page.js"
+    ],
+    "/(payload)/admin/views/invoices/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/views/invoices/page.css",
+      "static/chunks/app/(payload)/admin/views/invoices/page.js"
+    ],
+    "/(payload)/admin/views/fee-structures/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/views/fee-structures/page.css",
+      "static/chunks/app/(payload)/admin/views/fee-structures/page.js"
+    ],
+    "/(payload)/admin/views/finance/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/(payload)/admin/views/finance/page.css",
+      "static/chunks/app/(payload)/admin/views/finance/page.js"
+    ]
+  }
+}

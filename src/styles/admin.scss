@@ -1,0 +1,18 @@
+:root {
+  --brand-primary: #0e5cad;
+  --brand-secondary: #fdba4d;
+}
+
+.app__main {
+  background: linear-gradient(180deg, rgba(14, 92, 173, 0.06) 0%, rgba(253, 186, 77, 0.04) 100%);
+}
+
+.login__wrapper {
+  background-color: #f7faff;
+}
+
+.dashboard__welcome {
+  border-left: 4px solid var(--brand-primary);
+  padding-left: 1.5rem;
+}
+

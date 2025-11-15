@@ -1,0 +1,55 @@
+{
+  "name": "codehub-management",
+  "version": "1.0.0",
+  "description": "An example of custom fields in Payload.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "_dev": "cross-env NODE_OPTIONS=--no-deprecation next dev",
+    "build": "cross-env NODE_OPTIONS=--no-deprecation next build",
+    "dev": "cross-env NODE_OPTIONS=--no-deprecation next dev",
+    "generate:importmap": "cross-env NODE_OPTIONS=--no-deprecation payload generate:importmap",
+    "generate:schema": "payload-graphql generate:schema",
+    "generate:types": "payload generate:types",
+    "payload": "cross-env NODE_OPTIONS=--no-deprecation payload",
+    "seed": "cross-env NODE_OPTIONS=--no-deprecation tsx scripts/seed.ts",
+    "seed:globals": "cross-env NODE_OPTIONS=--no-deprecation tsx scripts/seed.ts globals",
+    "seed:core": "cross-env NODE_OPTIONS=--no-deprecation tsx scripts/seed.ts core",
+    "seed:people": "cross-env NODE_OPTIONS=--no-deprecation tsx scripts/seed.ts people",
+    "seed:operations": "cross-env NODE_OPTIONS=--no-deprecation tsx scripts/seed.ts operations",
+    "seed:finance": "cross-env NODE_OPTIONS=--no-deprecation tsx scripts/seed.ts finance",
+    "seed:engagement": "cross-env NODE_OPTIONS=--no-deprecation tsx scripts/seed.ts engagement",
+    "seed:analytics": "cross-env NODE_OPTIONS=--no-deprecation tsx scripts/seed.ts analytics",
+    "start": "cross-env NODE_OPTIONS=--no-deprecation next start"
+  },
+  "dependencies": {
+    "@payloadcms/db-mongodb": "3.63.0",
+    "@payloadcms/db-postgres": "^3.63.0",
+    "@payloadcms/db-vercel-postgres": "^3.63.0",
+    "@payloadcms/graphql": "3.63.0",
+    "@payloadcms/next": "3.63.0",
+    "@payloadcms/richtext-lexical": "3.63.0",
+    "@payloadcms/ui": "3.63.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^8.2.0",
+    "graphql": "^16.9.0",
+    "install": "^0.13.0",
+    "next": "^15.2.3",
+    "payload": "3.63.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.6.13",
+    "@types/ejs": "^3.1.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^15.0.0",
+    "tsx": "^4.16.2",
+    "typescript": "5.5.2"
+  },
+  "engines": {
+    "node": "^18.20.2 || >=20.9.0"
+  }
+}

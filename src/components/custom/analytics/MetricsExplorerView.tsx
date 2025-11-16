@@ -255,7 +255,11 @@ const MetricsExplorerView = () => {
                                 {snapshot.institute && typeof snapshot.institute === 'object' && ` • ${snapshot.institute.name}`}
                               </div>
                             </div>
-                            <Pill size="small" style={{ background: 'var(--theme-elevation-200)' }}>
+                            {/* @ts-ignore - Pill style prop not in types but works at runtime */}
+                            <Pill
+                              size="small"
+                              {...({ style: { background: 'var(--theme-elevation-200)' } } as any)}
+                            >
                               {snapshot.type}
                             </Pill>
                           </div>
@@ -312,7 +316,11 @@ const MetricsExplorerView = () => {
                                 {log.module} • {log.createdAt ? new Date(log.createdAt).toLocaleString() : 'No date'}
                               </div>
                             </div>
-                            <Pill size="small" style={{ background: 'var(--theme-elevation-200)' }}>
+                            {/* @ts-ignore - Pill style prop not in types but works at runtime */}
+                            <Pill
+                              size="small"
+                              {...({ style: { background: 'var(--theme-elevation-200)' } } as any)}
+                            >
                               {log.module}
                             </Pill>
                           </div>
@@ -487,7 +495,11 @@ const MetricsExplorerView = () => {
                     <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: 'var(--theme-text-300)', marginBottom: '0.25rem' }}>
                       Module
                     </div>
-                    <Pill size="small" style={{ background: 'var(--theme-elevation-200)' }}>
+                    {/* @ts-ignore - Pill style prop not in types but works at runtime */}
+                    <Pill
+                      size="small"
+                      {...({ style: { background: 'var(--theme-elevation-200)' } } as any)}
+                    >
                       {selectedLog.module || 'system'}
                     </Pill>
                   </div>

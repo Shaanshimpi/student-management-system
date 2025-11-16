@@ -25,15 +25,17 @@ const FilterDropdown = ({ label, options, value, onChange, active }: FilterDropd
 
   return (
     <div style={{ position: 'relative', display: 'inline-block' }}>
-      {/* @ts-expect-error - Pill style prop not in types but works at runtime */}
+      {/* @ts-ignore - Pill style prop not in types but works at runtime */}
       <Pill
         size="small"
         onClick={() => setIsOpen(!isOpen)}
-        style={{
-          cursor: 'pointer',
-          background: active ? 'var(--theme-success-100)' : 'var(--theme-elevation-100)',
-          border: active ? '1px solid var(--theme-success-400)' : '1px solid var(--theme-border-color)',
-        } as any}
+        {...({
+          style: {
+            cursor: 'pointer',
+            background: active ? 'var(--theme-success-100)' : 'var(--theme-elevation-100)',
+            border: active ? '1px solid var(--theme-success-400)' : '1px solid var(--theme-border-color)',
+          },
+        } as any)}
       >
         {label}: {value ? options.find((o) => o.id === value)?.name ?? value : '—'} {isOpen ? '▲' : '▼'}
       </Pill>
@@ -327,19 +329,23 @@ const FilterToolbar = () => {
         active={!!state.classGroupId}
       />
       {(state.instituteId || state.branchId || state.batchId || state.classGroupId || state.trackId) && (
-        {/* @ts-expect-error - Pill style prop not in types but works at runtime */}
-        <Pill
-          size="small"
-          onClick={() => setFilters({ instituteId: null, branchId: null, batchId: null, classGroupId: null, trackId: null })}
-          style={{
-            cursor: 'pointer',
-            background: 'var(--theme-danger-100)',
-            border: '1px solid var(--theme-danger-400)',
-            color: 'var(--theme-danger-600)',
-          } as any}
-        >
-          Clear All
-        </Pill>
+        <>
+          {/* @ts-ignore - Pill style prop not in types but works at runtime */}
+          <Pill
+            size="small"
+            onClick={() => setFilters({ instituteId: null, branchId: null, batchId: null, classGroupId: null, trackId: null })}
+            {...({
+              style: {
+                cursor: 'pointer',
+                background: 'var(--theme-danger-100)',
+                border: '1px solid var(--theme-danger-400)',
+                color: 'var(--theme-danger-600)',
+              },
+            } as any)}
+          >
+            Clear All
+          </Pill>
+        </>
       )}
     </div>
   )

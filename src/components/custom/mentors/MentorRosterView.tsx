@@ -259,9 +259,15 @@ const MentorRosterView = () => {
                           )}
                         </div>
                         {overAllocated && (
-                          <Pill size="small" style={{ background: 'var(--theme-danger-400)', color: '#fff' }}>
-                            Over-allocated
-                          </Pill>
+                          <>
+                            {/* @ts-ignore - Pill style prop not in types but works at runtime */}
+                            <Pill
+                              size="small"
+                              {...({ style: { background: 'var(--theme-danger-400)', color: '#fff' } } as any)}
+                            >
+                              Over-allocated
+                            </Pill>
+                          </>
                         )}
                       </div>
 
@@ -281,17 +287,22 @@ const MentorRosterView = () => {
                           <div style={labelStyle}>Expertise</div>
                           <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.25rem' }}>
                             {expertise.map((exp, idx) => (
-                              <Pill
-                                key={idx}
-                                size="small"
-                                style={{
-                                  background: 'var(--theme-success-100)',
-                                  border: '1px solid var(--theme-success-400)',
-                                  color: 'var(--theme-success-700)',
-                                }}
-                              >
-                                {exp.label}
-                              </Pill>
+                              <>
+                                {/* @ts-ignore - Pill style prop not in types but works at runtime */}
+                                <Pill
+                                  key={idx}
+                                  size="small"
+                                  {...({
+                                    style: {
+                                      background: 'var(--theme-success-100)',
+                                      border: '1px solid var(--theme-success-400)',
+                                      color: 'var(--theme-success-700)',
+                                    },
+                                  } as any)}
+                                >
+                                  {exp.label}
+                                </Pill>
+                              </>
                             ))}
                           </div>
                         </div>
@@ -302,16 +313,21 @@ const MentorRosterView = () => {
                           <div style={labelStyle}>Preferred Modes</div>
                           <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.25rem' }}>
                             {preferredModes.map((mode) => (
-                              <Pill
-                                key={mode}
-                                size="small"
-                                style={{
-                                  background: 'var(--theme-elevation-200)',
-                                  fontSize: '0.75rem',
-                                }}
-                              >
-                                {mode}
-                              </Pill>
+                              <>
+                                {/* @ts-ignore - Pill style prop not in types but works at runtime */}
+                                <Pill
+                                  key={mode}
+                                  size="small"
+                                  {...({
+                                    style: {
+                                      background: 'var(--theme-elevation-200)',
+                                      fontSize: '0.75rem',
+                                    },
+                                  } as any)}
+                                >
+                                  {mode}
+                                </Pill>
+                              </>
                             ))}
                           </div>
                         </div>

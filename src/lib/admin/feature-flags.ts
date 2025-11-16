@@ -90,7 +90,7 @@ export const checkFeatureFlag = (
 
   // If no restrictions, return enabled state (default true)
   if (!config.roles && !config.institutes && !config.users) {
-    return config.enabled !== false && config.enabled !== undefined ? config.enabled : true
+    return config.enabled ?? true
   }
 
   // Check role restriction
@@ -114,8 +114,8 @@ export const checkFeatureFlag = (
     }
   }
 
-  // If restrictions exist but none match, default to enabled
-  return config.enabled !== false && config.enabled !== undefined ? config.enabled : true
+  // If restrictions exist but none match, default to enabled (unless explicitly disabled)
+  return config.enabled ?? true
 }
 
 /**

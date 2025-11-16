@@ -109,7 +109,7 @@ export const StudentProfiles: CollectionConfig = {
   },
   hooks: {
     beforeChange: [
-      async ({ data, req, operation }) => {
+      async ({ data, req, operation: _operation }) => {
         // Always recompute displayName if it looks like an ID or matches admissionNumber
         const currentDisplayName = data.displayName
         const shouldRecompute = 

@@ -160,22 +160,24 @@ const StudentViewLandingContent = () => {
                       </div>
                       {student.status && (
                         <>
-                          {/* @ts-expect-error - Pill style prop not in types but works at runtime */}
+                          {/* Pill style prop not in types but works at runtime */}
                           <Pill
-                          size="small"
-                          style={{
-                            alignSelf: 'flex-start',
-                            background:
-                              student.status === 'enrolled'
-                                ? 'var(--theme-success-400)'
-                                : student.status === 'graduated'
-                                ? 'var(--theme-success-300)'
-                                : student.status === 'dropped'
-                                ? 'var(--theme-danger-400)'
-                                : 'var(--theme-text-400)',
-                            color: '#fff',
-                          } as any}
-                        >
+                            size="small"
+                            {...({
+                              style: {
+                                alignSelf: 'flex-start',
+                                background:
+                                  student.status === 'enrolled'
+                                    ? 'var(--theme-success-400)'
+                                    : student.status === 'graduated'
+                                    ? 'var(--theme-success-300)'
+                                    : student.status === 'dropped'
+                                    ? 'var(--theme-danger-400)'
+                                    : 'var(--theme-text-400)',
+                                color: '#fff',
+                              },
+                            } as any)}
+                          >
                             {student.status}
                           </Pill>
                         </>
